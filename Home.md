@@ -1,4 +1,15 @@
 # Change Log
+## v0.3.0
+* Window now has panning
+* Scrolling zooms faster at larger time ranges
+* Higher time frames no longer ignore certain exchanges thinking they had downtime
+* Now handles case if API returns fewer candles than requested
+* Calculating EMAs no longer excludes the last exchange (unless it's CoinbasePro)
+* Moved the shifting of CoinbasePro data into correctData() function
+* Updates CoinbasePro live price sooner on start so chart title isn't as delayed
+* Disabled 1w interval for Bitfinex because their week starts on Wednesdays
+* Removed some commented out code
+
 ## v0.2.1
 ### Additions
 * Scroll on the chart to zoom in or out
