@@ -1,4 +1,11 @@
 # Change Log
+## v0.4.0
+* Added RSI indicator
+* Moved indicators to their own classes to a separate file so it's more modular
+* Changed the zooming and panning behavior slightly
+* Main program only needs to call update() on the chart object once instead of an update() and draw() call for every plot (price, volume, each indicator)
+ 
+
 ## v0.3.0
 * Window now has panning
 * Scrolling zooms faster at larger time ranges
