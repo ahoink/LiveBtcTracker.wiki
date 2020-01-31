@@ -1,10 +1,21 @@
 # Change Log
+## v0.5.0
+* Added timestamp with date and time to display string when cursor is on a candle
+* Added time remaining in current candle to the title string
+* Include CoinbasePro data in candlestick chart (I forget why I disabled it before)
+* Error check when retrieving 24 hour volume at start
+* Error check when retrieving live ticker
+* Fixed bug if CoinbasePro was down but still tried to retrieve live ticker
+* Fixed bug when new volume bar is created while showing volume breakdown (all exchanges ended up the same color)
+* Fixed CoinbasePro candlestick data was out of order
+* Fixed volume string being placed too high when panning the chart
+* Fixed High/Low marking lines to correctly set based on the current viewing window, not the full data
+
 ## v0.4.0
 * Added RSI indicator
 * Moved indicators to their own classes to a separate file so it's more modular
 * Changed the zooming and panning behavior slightly
 * Main program only needs to call update() on the chart object once instead of an update() and draw() call for every plot (price, volume, each indicator)
- 
 
 ## v0.3.0
 * Window now has panning
