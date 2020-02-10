@@ -10,6 +10,15 @@
 * Fixed CoinbasePro candlestick data was out of order
 * Fixed volume string being placed too high when panning the chart
 * Fixed High/Low marking lines to correctly set based on the current viewing window, not the full data
+#### v0.5.3
+* Fixed bug where the previous candle, volume bar, and macd bar would disappear when a new one was created
+* Fixed bug where cursor text (when you mouse over a candle) shifts out of place when zooming or panning
+* Fixed bug where chart objects and bounds of y-axis are occasionally messed up on launch
+* Fixed bug where one or more exchange is labeled as having a "period of downtime" when the application is launched within ~10 seconds of a new time interval starting
+* Implemented the faster drawing for the volume breakdown by exchange
+* Prevent live ticker text from being (physically) placed too high on the plot
+* Fixed bounds of y-axis on MACD chart
+* minor code cleanup and reorganization
 
 ## v0.4.0
 * Added RSI indicator
