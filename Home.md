@@ -1,4 +1,14 @@
 # Change Log
+## v0.6.0
+* Increased limit on amount of history that can be retrieved by paginating exchange APIs (still limited by OKEx max total data limit)
+* Using an abstract class for indicators to force implmentation of specific functions
+* Display a "loading" message when application is launched
+* Full dark mode
+* Added fibonacci levels
+* Moved color codes (i.e. #cecece) to a Colors class so chart/figure colors can be easily modifed
+* Fix graphical bug that occurred when resizing the figure using fast drawing
+* Fixed positioning of text for high/low level markers
+
 ## v0.5.0
 * Added timestamp with date and time to display string when cursor is on a candle
 * Added time remaining in current candle to the title string
