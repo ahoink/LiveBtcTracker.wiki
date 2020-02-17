@@ -1,4 +1,14 @@
 # Change Log
+## v0.7.0
+* Can technically be configured for altcoins by changing the string value of COIN in BTC_API.py (e.g. "BTC" -> "ETH")
+* Added function to API class to check if a trading symbol is valid for a particular exchange
+* Added diagonal line to connect all fib levels extending from the highest to lowest point
+* 24hr volume in console now displays percentage of total volume for each exchange
+* Disabled 1w interval for OKEx
+* Fixed fib level markers start points
+* Fixed bug where all volume bars are blue when application is launched near the start of a new time interval
+* Fixed bug that messed up Binance weekly data
+
 ## v0.6.0
 * Increased limit on amount of history that can be retrieved by paginating exchange APIs (still limited by OKEx max total data limit)
 * Using an abstract class for indicators to force implmentation of specific functions
