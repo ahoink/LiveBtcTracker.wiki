@@ -1,4 +1,13 @@
 # Change Log
+## v0.8.0
+* Added command-line option to specific the ticker symbol of the coin you want to watch (see --help)
+* Added Bollinger Band (can toggle with 'B' key)
+* Active candle now uses CoinbasePro live ticker endpoint instead of the candlestick endpoint
+* Fixed Volume and MACD EMAs and are no longer limited to 200 data points
+* Fixed bug where all volume bars were blue if binance server was down for even a single candle
+* Fixed division by zero bug if Public Endpoints of the Binance API are active when the exchange is down (no trade volume)
+* Code refactoring on LiveBtcTracker.py
+
 ## v0.7.0
 * Can technically be configured for altcoins by changing the string value of COIN in BTC_API.py (e.g. "BTC" -> "ETH")
 * Added function to API class to check if a trading symbol is valid for a particular exchange
