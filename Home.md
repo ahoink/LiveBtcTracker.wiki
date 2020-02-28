@@ -1,4 +1,10 @@
 # Change Log
+## v0.9.0
+* Added OBV (On-balance Volume) Indicator
+* New method for finding exchanges that were down for some time
+* Indicators should no longer use invalid data (i.e. exchange(s) was down for a period)
+* Fixed bug when paginating exchange API for extra history for an altcoin (defaulted to BTC for additional API calls)
+
 ## v0.8.0
 * Added command-line option to specific the ticker symbol of the coin you want to watch (see --help)
 * Added Bollinger Band (can toggle with 'B' key)
