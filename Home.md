@@ -1,4 +1,10 @@
 # Change Log
+## v0.10.0
+* Added commandline option to update the chart less often to reduce CPU and fan usage (see --help for details)
+* Added a timestamp to the console message that prints when we stop communicating with an exchange after three consecutive failures
+* Added ability to remove indicators at runtime by clicking an X that appears on the lower right corner of the axis
+* Code refactoring/added comments
+
 ## v0.9.0
 * Added OBV (On-balance Volume) Indicator
 * New method for finding exchanges that were down for some time
