@@ -1,4 +1,14 @@
 # Change Log
+## v0.12.0
+* Added ability to remove indicators via Settings dialog
+* Added ability to change additional configuration parameters via Settings dialog that previously required restart and CL options
+* Added ability to save/load configurations and change default configuration via Settings dialog
+* Fixed bug where application would report a RuntimeError and crash after closing the Settings dialog
+* Fixed bug where price candle would drop or create a low wick if there was an error communicating with CoinbasePro
+* Fixed bug where Bollingerband and/or Fib-retracement would occasionally reappear on the chart for a brief moment when disabled
+* Fixed bug where application would silently exit instead of printing ending messages (after updating matplotlib)
+* minor code cleanup and added comments
+
 ## v0.10.0
 * Added commandline option to update the chart less often to reduce CPU and fan usage (see --help for details)
 * Added a timestamp to the console message that prints when we stop communicating with an exchange after three consecutive failures
