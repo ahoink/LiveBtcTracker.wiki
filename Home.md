@@ -8,6 +8,11 @@
 * Fixed bug where Bollingerband and/or Fib-retracement would occasionally reappear on the chart for a brief moment when disabled
 * Fixed bug where application would silently exit instead of printing ending messages (after updating matplotlib)
 * minor code cleanup and added comments
+#### v0.12.1
+* Fixed crash that occurs if no exchanges are availabile to communicate with
+* Added fill to BollingerBands
+* Fixed gridlines not updating or redrawing correctly
+* Fixed volume buy ratio text not appearing in the proper position.
 
 ## v0.10.0
 * Added commandline option to update the chart less often to reduce CPU and fan usage (see --help for details)
