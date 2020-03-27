@@ -1,4 +1,12 @@
 # Change Log
+## v0.13.0
+* Moved volume chart to separate class
+* Config files now include software version number
+* Old config files are automatically updated if new config parameters/settings have been added
+* Added command-line option to launch application in fullscreen (and does so on a second monitor if it exists)
+* Added setting to control how many candles are in the viewable window at startup
+* Fixed mistake in checking timestamps of history data
+
 ## v0.12.0
 * Added ability to remove indicators via Settings dialog
 * Added ability to change additional configuration parameters via Settings dialog that previously required restart and CL options
