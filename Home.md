@@ -1,4 +1,12 @@
 # Change Log
+## v0.14.0
+* **Estimate** how many candles it'll take to reset RSI to 50, and what price it'll end up at
+    - RSI chart displays: current RSI, # candles to reset to 50, estimated price after resetting 
+    - e.g. "78.65, 8, 18310.60"
+* Add timestamp to messages when an error occurs when making an API request to an exchange
+* Fix bug when OBV indicator is added when the max number of candles are displayed in the chart
+* Removed version number from README
+
 ## v0.13.0
 * Moved volume chart to separate class
 * Config files now include software version number
